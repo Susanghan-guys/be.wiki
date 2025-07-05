@@ -5,7 +5,7 @@
 > 4. [Body](#4-body)
 > 5. [Footer](#5-footer)
 
-# 📦 Commit Convention
+# 📂 Commit Convention
 ---
 ### **예시!!**
 ```text
